@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="TODO">
+        <h1>TODO List</h1>
+        <div class="New-Todo">
+            <h3>Add New Todo</h3>
+            <label for="Title">Title:</label>
+            <div class="input">
+                <input type="text" id="title" placeholder="Enter todo title">
+            </div>
+            <label for="Description">Description</label>
+            <div><input name="" id="description"  placeholder="Enter todo description (optional)"></div>
+            <label for="Priority">Priority</label>
+            <div>
+            <select name="priority" id="">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            </div>
+            <label for="Due date">Due Date: </label>
+            <div class="input">
+                <input type="date">
+            </div>
+            <button class="btn-add">Add Todo </button>
+        </div>
+        <div class="filter">
+            <div class="all">
+                <label for="Filter">Filter: </label>
+                <select class="option" name="filter" id="filter">
+                    <option value="All">All</option>
+                    <option value="First">First</option>
+                    <option value="Second">Second</option>
+                    <option value="Third">Third</option>
+                </select>
+            </div>
+            <div>
+                <button class="btn">Total: 1</button>
+                <button class="btn">Completed: 0</button>
+                <button class="btn">Pending: 1</button>
+            </div>
+        </div>
+        <h2>Your Todos</h2>
+        <div class="my-todos">
+            <div class="todo-1">
+                <h3>Jeff Studio</h3>
+                <button class="btn-high">HIGH</button>
+            </div>
+            <p>is a tech company</p>
+            <div class="created">
+                <p>Created: 1/8/2025</p>
+                <p>Due: 23 days left</p>
+            </div>
+            <div class="btn-1">
+                <button class="btn-2">Complete</button>
+                <button class="btn-3">Edit</button>
+                <button class="btn-4">Delete</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
